@@ -46,6 +46,58 @@ Trois personae seront examinées pour mieux développer le site web :
               - activités en group ;
               - appels Zoom.
 
+
+## Cas d'utilisation
+
 ![image](https://user-images.githubusercontent.com/96054452/159174247-746647e9-9d7f-4bce-a479-f03a576036fc.png)
+
+
+## Zonings - Sign-up
+
+![image](https://user-images.githubusercontent.com/96054452/159174334-3458c036-8d7a-44c0-a57d-f76868d5d880.png)
+![image](https://user-images.githubusercontent.com/96054452/159174344-a0be079e-0bfb-43c5-8b94-62a97617d3b0.png)
+
+
+## Zonings - Sign-in
+
+![image](https://user-images.githubusercontent.com/96054452/159174364-cd93e5b6-2858-4e40-8901-4242cfdcae4e.png)
+![image](https://user-images.githubusercontent.com/96054452/159174374-f0006ded-43cf-4706-9dc2-d33aa6b38490.png)
+
+
+## Wireframes- Sign-up
+
+![image](https://user-images.githubusercontent.com/96054452/159174413-744d1261-e22e-469a-91fa-74c41e394871.png)
+
+
+## Wireframes- Sign-in
+
+![image](https://user-images.githubusercontent.com/96054452/159174420-3e07239d-12e3-4b39-86dd-17ed91eaa5d7.png)
+
+
+## Site map - bénévole
+
+![image](https://user-images.githubusercontent.com/96054452/159174455-8dd16199-f63b-4bad-99ed-6af649e7f51c.png)
+
+
+## Site map - personne âgée
+
+![image](https://user-images.githubusercontent.com/96054452/159174484-15caa828-21e8-4689-8872-1f118f572830.png)
+
+
+## Site map - assistant social
+
+![image](https://user-images.githubusercontent.com/96054452/159174492-33993c9e-68f8-4638-bec4-654ca3354974.png)
+
+
+
+
+
+
+
+
+
+
+
+
 
 
