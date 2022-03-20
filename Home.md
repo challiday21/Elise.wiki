@@ -46,5 +46,6 @@ Trois personae seront examinées pour mieux développer le site web :
               - activités en group ;
               - appels Zoom.
 
+![image](https://user-images.githubusercontent.com/96054452/159174247-746647e9-9d7f-4bce-a479-f03a576036fc.png)
 
 
