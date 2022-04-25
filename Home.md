@@ -36,15 +36,15 @@ Trois personae seront examinées pour mieux développer le site web :
       - appels Zoom.
 - Acceptance par l'administrateur d'Elise, un assistant social, d'un offre d'aide par un bénévole:
       - sélection de
-             - personne âgée auquel un bénévole rendra visite ;
-             - activité que le bénévole aidera à mettre en place.
+             * personne âgée auquel un bénévole rendra visite ;
+             * activité que le bénévole aidera à mettre en place.
       - envoi d'un message email au bénévole avec les coordonnées pertinents.
 - Suite à l'acceptance par un administrateur d'un offre d'aide, un bénévole va :
       - accepter la proposition du bénévolat reçu par un message email ;
       - confirmer les dates ou les jours et le nature des services pour :
-              - une visite à domicile ;
-              - activités en group ;
-              - appels Zoom.
+              * une visite à domicile ;
+              * activités en group ;
+              * appels Zoom.
 
 
 ## Cas d'utilisation
