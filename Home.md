@@ -51,6 +51,10 @@ Trois personae seront examinées pour mieux développer le site web :
 
 ![image](https://user-images.githubusercontent.com/96054452/159174247-746647e9-9d7f-4bce-a479-f03a576036fc.png)
 
+![image](https://user-images.githubusercontent.com/96054452/168698721-eb64687b-a417-4779-971e-c11a0cbbf7fa.png)
+
+
+
 
 ## Zonings - Sign-up
 
@@ -87,6 +91,10 @@ Trois personae seront examinées pour mieux développer le site web :
 ## Site map - assistant social
 
 ![image](https://user-images.githubusercontent.com/96054452/159174492-33993c9e-68f8-4638-bec4-654ca3354974.png)
+
+![image](https://user-images.githubusercontent.com/96054452/168698661-64fccb21-7755-49a4-9d65-211ab68086ab.png)
+
+
 
 
 
